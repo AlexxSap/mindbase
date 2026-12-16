@@ -28,7 +28,6 @@ https://softwarepatternslexicon.com/haskell/logging-monitoring-and-observability
 https://haskellforall.com/
 https://haskellforall.com/2018/02/the-wizard-monoid
 https://haskellforall.com/2018/05/how-i-evaluate-haskell-packages
-https://haskellforall.com/2019/06/the-cap-theorem-for-software-engineering
 https://haskellforall.com/2019/12/prefer-to-use-fail-for-io-exceptions
 https://haskellforall.com/2020/04/blazing-fast-fibonacci-numbers-using
 https://haskellforall.com/2021/05/the-trick-to-avoid-deeply-nested-error
@@ -48,5 +47,3 @@ https://haskellforall.com/2026/06/record-type-inference-for-dummies
 Building Terminal User Interfaces with Haskell
 https://www.youtube.com/watch?v=qbDQdXfcaO8
 
-Maximizing the Power of Haskell
-https://www.youtube.com/watch?v=ctQNwuxYIWw&list=PLKgvC6KlFXrBDOMQHQv08d4IkF-QW-anK&index=4
